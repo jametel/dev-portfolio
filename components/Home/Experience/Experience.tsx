@@ -30,8 +30,12 @@ const Experience = () => {
             <div>
                 <h1 className='text-3xl sm:text-4xl font-bold text-text-primary'>Work Experience</h1>
                 <div className='mt-10'>
-                    <ExperienceCard Icon={RiTeamFill} role='Vibe Queue | Project Lead' borderColor='border-laser-purple/50' shadowColor='shadow-laser-purple/20'
-                    description='Lead project manager and software developer of a team of 5. ' />
+                    <ExperienceCard Icon={RiTeamFill} role='Andromeda Systems | Software Testing Intern' borderColor='border-laser-red/50' shadowColor='shadow-laser-red/20'
+                    description='Completed manual and regression testing for web applications tracked in Jira.' />
+                </div>
+                <div className='mt-10'>
+                    <ExperienceCard Icon={RiTeamFill} role='Rhythmiq | Project Lead' borderColor='border-laser-purple/50' shadowColor='shadow-laser-purple/20'
+                    description='Lead project manager and software developer of a team of 6.' />
                 </div>
             </div>
             {/* EDUCATION EXPERIENCE */}
