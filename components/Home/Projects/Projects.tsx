@@ -22,7 +22,7 @@ const Projects = () => {
               <div className='flex flex-wrap gap-2 px-4 pb-4'>
                 <span className='px-3 py-1 bg-laser-purple/20 text-laser-purple text-sm rounded-full border border-laser-purple/50'>Next.js</span>
                 <span className='px-3 py-1 bg-laser-purple/20 text-laser-purple text-sm rounded-full border border-laser-purple/50'>Supabase</span>
-                <span className='px-3 py-1 bg-laser-purple/20 text-laser-purple text-sm rounded-full border border-laser-purple/50'>Typescript</span>
+                <span className='px-3 py-1 bg-laser-purple/20 text-laser-purple text-sm rounded-full border border-laser-purple/50'>TypeScript</span>
               </div>
             </div>
           </a>
